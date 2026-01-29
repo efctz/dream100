@@ -27,10 +27,10 @@ Decimal phases appear between their surrounding integers in numeric order.
   1. Specific Apify actor identified for scraping LinkedIn posts from profiles
   2. Specific Apify actor identified for scraping comments from posts
   3. Both actors validated to return required data fields (profile URL, name, headline, company)
-**Plans**: TBD
+**Plans**: 1 plan
 
 Plans:
-- [ ] 01-01: TBD during planning
+- [ ] 01-01-PLAN.md - Evaluate and validate Apify scrapers for LinkedIn posts and comments
 
 ### Phase 2: Workflow Foundation
 **Goal**: Build functional n8n workflow that reads Dream 25 list and runs on schedule
@@ -81,7 +81,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Research & Tool Selection | 0/TBD | Not started | - |
+| 1. Research & Tool Selection | 0/1 | Planned | - |
 | 2. Workflow Foundation | 0/TBD | Not started | - |
 | 3. LinkedIn Scraping | 0/TBD | Not started | - |
 | 4. Clay Integration | 0/TBD | Not started | - |
