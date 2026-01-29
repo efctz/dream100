@@ -5,23 +5,23 @@
 See: .planning/PROJECT.md (updated 2025-01-29)
 
 **Core value:** Automatically capture engaged LinkedIn users who comment on influencer posts — these are warm leads showing intent by participating in relevant discussions.
-**Current focus:** Phase 3 - LinkedIn Scraping (next)
+**Current focus:** Phase 3 - LinkedIn Scraping (in progress)
 
 ## Current Position
 
-Phase: 2 of 4 complete (Workflow Foundation)
-Plan: Ready for Phase 3
-Status: Phase 2 complete
-Last activity: 2026-01-29 — Phase 2 complete
+Phase: 3 of 4 in progress (LinkedIn Scraping)
+Plan: 1 of 2 complete
+Status: In progress
+Last activity: 2026-01-29 — Completed 03-01-PLAN.md (Posts Scraping)
 
-Progress: [█████░░░░░] 50%
+Progress: [██████░░░░] 60%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 2
-- Average duration: 10 min
-- Total execution time: 0.33 hours
+- Total plans completed: 3
+- Average duration: 8 min
+- Total execution time: 0.42 hours
 
 **By Phase:**
 
@@ -29,10 +29,11 @@ Progress: [█████░░░░░] 50%
 |-------|-------|------------|----------|
 | 01 Research & Tool Selection | 1 | 5min | 5min |
 | 02 Workflow Foundation | 1 | 15min | 15min |
+| 03 LinkedIn Scraping | 1 | 5min | 5min |
 
 **Recent Trend:**
-- Last 5 plans: 01-01 (5min), 02-01 (15min)
-- Trend: Execution plans take longer than research plans
+- Last 5 plans: 01-01 (5min), 02-01 (15min), 03-01 (5min)
+- Trend: Cloud-based n8n changes execute faster than initial setup
 
 *Updated after each plan completion*
 
@@ -52,6 +53,9 @@ Recent decisions affecting current work:
 - **01-01:** Apply 24h time filter at scraper level via postedLimit parameter
 - **02-01:** Embed CSV data in Code node (n8n on Render cannot access local files)
 - **02-01:** Use weeks interval with weekday selection instead of cron expression for Schedule Trigger
+- **03-01:** Use run-sync-get-dataset-items for synchronous Apify execution
+- **03-01:** 120s timeout for LinkedIn scraping (generous to avoid premature failures)
+- **03-01:** Filter posts in Code node (Apify actor lacks built-in time filtering)
 
 ### Key Findings from Phase 1
 
@@ -68,10 +72,17 @@ Recent decisions affecting current work:
 - **Workflow URL:** https://n8n-1tdr.onrender.com (find in workflows list)
 - **Status:** Deployed, inactive (ready to activate)
 
+### Key Artifacts from Phase 3 (Plan 01)
+
+- **Scrape Posts node:** HTTP Request calling apimaestro~linkedin-profile-posts
+- **Filter Recent Posts node:** Code node with 24h filtering and empty handling
+- **Output per post:** postUrl, postedAt, commentsCount, influencerUrl, influencerName
+
 ### Pending Todos
 
 - Configure error email notifications in n8n (deferred - can add later)
 - Activate workflow when ready for scheduled runs
+- Set APIFY_TOKEN environment variable in n8n before testing
 
 ### Blockers/Concerns
 
@@ -79,6 +90,6 @@ None.
 
 ## Session Continuity
 
-Last session: 2026-01-29 (phase 2 execution)
-Stopped at: Plan 02-01 complete, ready for phase verification
+Last session: 2026-01-29 (phase 3 execution)
+Stopped at: Plan 03-01 complete, ready for Plan 03-02 (Comments Scraping)
 Resume file: None
