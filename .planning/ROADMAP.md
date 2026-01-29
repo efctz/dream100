@@ -70,10 +70,10 @@ Plans:
   1. Workflow sends commenter data to Clay webhook successfully
   2. Each record includes source context (which influencer, which post)
   3. Complete end-to-end run captures commenters and delivers to Clay
-**Plans**: TBD
+**Plans**: 1 plan
 
 Plans:
-- [ ] 04-01: TBD during planning
+- [ ] 04-01-PLAN.md - Add batching and Clay webhook integration
 
 ## Progress
 
@@ -85,4 +85,4 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4
 | 1. Research & Tool Selection | 1/1 | Complete | 2026-01-29 |
 | 2. Workflow Foundation | 1/1 | Complete | 2026-01-29 |
 | 3. LinkedIn Scraping | 2/2 | Complete | 2026-01-29 |
-| 4. Clay Integration | 0/TBD | Not started | - |
+| 4. Clay Integration | 0/1 | Not started | - |
