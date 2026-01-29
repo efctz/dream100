@@ -9,24 +9,24 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Data Source
 
-- [ ] **DS-01**: Read Dream 25 influencer list from local CSV file
-- [ ] **DS-02**: CSV contains LinkedIn profile URLs (one per row)
+- [x] **DS-01**: Read Dream 25 influencer list from local CSV file
+- [x] **DS-02**: CSV contains LinkedIn profile URLs (one per row)
 
 ### Scraping
 
-- [ ] **SCRP-01**: Scrape posts from each influencer (last 24 hours only)
-- [ ] **SCRP-02**: Scrape all comments on discovered posts
-- [ ] **SCRP-03**: Capture commenter profile URL from comment data
-- [ ] **SCRP-04**: Capture commenter name, headline, company (if available from comment data)
-- [ ] **SCRP-05**: Handle influencers with no recent posts gracefully (skip, no errors)
-- [ ] **SCRP-06**: Limit to ~100 comments per post, prioritizing low-engagement comments (few/no replies)
-- [ ] **SCRP-07**: Research and select best Apify scrapers for LinkedIn posts and comments
+- [x] **SCRP-01**: Scrape posts from each influencer (last 24 hours only)
+- [x] **SCRP-02**: Scrape all comments on discovered posts
+- [x] **SCRP-03**: Capture commenter profile URL from comment data
+- [x] **SCRP-04**: Capture commenter name, headline, company (if available from comment data)
+- [x] **SCRP-05**: Handle influencers with no recent posts gracefully (skip, no errors)
+- [x] **SCRP-06**: Limit to ~100 comments per post, prioritizing low-engagement comments (few/no replies)
+- [x] **SCRP-07**: Research and select best Apify scrapers for LinkedIn posts and comments
 
 ### Automation
 
-- [ ] **AUTO-01**: Workflow triggers on daily schedule
-- [ ] **AUTO-02**: Build workflow using n8n (via n8n MCP server)
-- [ ] **AUTO-03**: Use Apify for LinkedIn scraping (via Apify MCP server)
+- [x] **AUTO-01**: Workflow triggers on daily schedule
+- [x] **AUTO-02**: Build workflow using n8n (via n8n MCP server)
+- [x] **AUTO-03**: Use Apify for LinkedIn scraping (via Apify MCP server)
 
 ### Output
 
@@ -62,18 +62,18 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| DS-01 | Phase 2 | Pending |
-| DS-02 | Phase 2 | Pending |
-| SCRP-01 | Phase 3 | Pending |
-| SCRP-02 | Phase 3 | Pending |
-| SCRP-03 | Phase 3 | Pending |
-| SCRP-04 | Phase 3 | Pending |
-| SCRP-05 | Phase 3 | Pending |
-| SCRP-06 | Phase 3 | Pending |
+| DS-01 | Phase 2 | Complete |
+| DS-02 | Phase 2 | Complete |
+| SCRP-01 | Phase 3 | Complete |
+| SCRP-02 | Phase 3 | Complete |
+| SCRP-03 | Phase 3 | Complete |
+| SCRP-04 | Phase 3 | Complete |
+| SCRP-05 | Phase 3 | Complete |
+| SCRP-06 | Phase 3 | Complete |
 | SCRP-07 | Phase 1 | Complete |
-| AUTO-01 | Phase 2 | Pending |
-| AUTO-02 | Phase 2 | Pending |
-| AUTO-03 | Phase 2 | Pending |
+| AUTO-01 | Phase 2 | Complete |
+| AUTO-02 | Phase 2 | Complete |
+| AUTO-03 | Phase 2 | Complete |
 | OUT-01 | Phase 4 | Pending |
 | OUT-02 | Phase 4 | Pending |
 

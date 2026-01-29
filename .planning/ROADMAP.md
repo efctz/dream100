@@ -14,7 +14,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 
 - [x] **Phase 1: Research & Tool Selection** - Research and validate Apify scrapers for LinkedIn
 - [x] **Phase 2: Workflow Foundation** - Build n8n workflow with CSV input and scheduling
-- [ ] **Phase 3: LinkedIn Scraping** - Implement post and comment scraping logic
+- [x] **Phase 3: LinkedIn Scraping** - Implement post and comment scraping logic
 - [ ] **Phase 4: Clay Integration** - Push commenter data to Clay webhook
 
 ## Phase Details
@@ -59,8 +59,8 @@ Plans:
 **Plans**: 2 plans
 
 Plans:
-- [ ] 03-01-PLAN.md - Add posts scraping with 24h filtering and empty-post handling
-- [ ] 03-02-PLAN.md - Add comments scraping and transform data for Clay
+- [x] 03-01-PLAN.md - Add posts scraping with 24h filtering and empty-post handling
+- [x] 03-02-PLAN.md - Add comments scraping and transform data for Clay
 
 ### Phase 4: Clay Integration
 **Goal**: Push all commenter data to Clay webhook with source context
@@ -84,5 +84,5 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4
 |-------|----------------|--------|-----------|
 | 1. Research & Tool Selection | 1/1 | Complete | 2026-01-29 |
 | 2. Workflow Foundation | 1/1 | Complete | 2026-01-29 |
-| 3. LinkedIn Scraping | 0/2 | Not started | - |
+| 3. LinkedIn Scraping | 2/2 | Complete | 2026-01-29 |
 | 4. Clay Integration | 0/TBD | Not started | - |
