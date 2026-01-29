@@ -30,8 +30,8 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Output
 
-- [ ] **OUT-01**: Push all commenter data to Clay webhook
-- [ ] **OUT-02**: Include source context (which influencer, which post) with each commenter record
+- [x] **OUT-01**: Push all commenter data to Clay webhook
+- [x] **OUT-02**: Include source context (which influencer, which post) with each commenter record
 
 ## v2 Requirements
 
@@ -74,8 +74,8 @@ Which phases cover which requirements. Updated during roadmap creation.
 | AUTO-01 | Phase 2 | Complete |
 | AUTO-02 | Phase 2 | Complete |
 | AUTO-03 | Phase 2 | Complete |
-| OUT-01 | Phase 4 | Pending |
-| OUT-02 | Phase 4 | Pending |
+| OUT-01 | Phase 4 | Complete |
+| OUT-02 | Phase 4 | Complete |
 
 **Coverage:**
 - v1 requirements: 14 total
