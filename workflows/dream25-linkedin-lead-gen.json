@@ -1,0 +1,78 @@
+{
+  "name": "Dream25 LinkedIn Lead Gen",
+  "id": "tbnk76YNHm8nwMc1",
+  "url": "https://n8n-1tdr.onrender.com",
+  "nodes": [
+    {
+      "name": "Schedule Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "position": [400, 200],
+      "description": "Weekly schedule Mon-Fri at 7am ET"
+    },
+    {
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "position": [400, 400],
+      "description": "For manual testing"
+    },
+    {
+      "name": "Load Dream 25 Influencers",
+      "type": "n8n-nodes-base.code",
+      "position": [700, 300],
+      "description": "Loads 25 sales influencer profiles from embedded CSV data"
+    },
+    {
+      "name": "Scrape Posts",
+      "type": "n8n-nodes-base.httpRequest",
+      "position": [1000, 300],
+      "description": "Calls Apify apimaestro~linkedin-profile-posts to get recent posts"
+    },
+    {
+      "name": "Filter Recent Posts",
+      "type": "n8n-nodes-base.code",
+      "position": [1300, 300],
+      "description": "Filters to posts from last 24 hours, extracts postUrl"
+    },
+    {
+      "name": "Scrape Comments",
+      "type": "n8n-nodes-base.httpRequest",
+      "position": [1600, 300],
+      "description": "Calls Apify harvestapi~linkedin-post-comments for each post",
+      "config": {
+        "maxItems": 100,
+        "postedLimit": "24h",
+        "profileScraperMode": "short",
+        "scrapeReplies": false
+      }
+    },
+    {
+      "name": "Transform Comment Data",
+      "type": "n8n-nodes-base.code",
+      "position": [1900, 300],
+      "description": "Transforms comments to Clay-ready format with commenter profile data",
+      "outputFields": [
+        "commenterProfileUrl",
+        "commenterName",
+        "commenterHeadline",
+        "commenterCompany",
+        "commentText",
+        "commentDate",
+        "sourceInfluencer",
+        "sourceInfluencerUrl",
+        "sourcePostUrl",
+        "sourcePostDate",
+        "scrapedAt"
+      ]
+    }
+  ],
+  "connections": {
+    "Schedule Trigger -> Load Dream 25 Influencers": true,
+    "Manual Trigger -> Load Dream 25 Influencers": true,
+    "Load Dream 25 Influencers -> Scrape Posts": true,
+    "Scrape Posts -> Filter Recent Posts": true,
+    "Filter Recent Posts -> Scrape Comments": true,
+    "Scrape Comments -> Transform Comment Data": true
+  },
+  "lastUpdated": "2026-01-29T17:50:07.022Z",
+  "versionCounter": 9
+}
