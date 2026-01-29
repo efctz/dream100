@@ -5,16 +5,16 @@
 See: .planning/PROJECT.md (updated 2025-01-29)
 
 **Core value:** Automatically capture engaged LinkedIn users who comment on influencer posts — these are warm leads showing intent by participating in relevant discussions.
-**Current focus:** Phase 1 - Research & Tool Selection
+**Current focus:** Phase 2 - Workflow Foundation
 
 ## Current Position
 
-Phase: 1 of 4 (Research & Tool Selection)
-Plan: 1 of 1 in current phase
-Status: Phase complete
-Last activity: 2026-01-29 — Completed 01-01-PLAN.md (Apify scraper validation)
+Phase: 2 of 4 (Workflow Foundation)
+Plan: 0 of TBD in current phase
+Status: Ready to plan
+Last activity: 2026-01-29 — Phase 1 complete
 
-Progress: [█░░░░░░░░░] 10%
+Progress: [██░░░░░░░░] 25%
 
 ## Performance Metrics
 
@@ -50,6 +50,14 @@ Recent decisions affecting current work:
 - **01-01:** Use "short" profile mode (includes position field, no extra cost) vs "main" mode
 - **01-01:** Apply 24h time filter at scraper level via postedLimit parameter
 
+### Key Findings from Phase 1
+
+- **Posts scraper:** `apimaestro/linkedin-profile-posts` (99.98% success, $0.005/post)
+- **Comments scraper:** `harvestapi/linkedin-post-comments` (99.99% success, $0.002/comment)
+- **Critical field:** `actor.linkedinUrl` contains commenter profile URL for Clay
+- **Cost estimate:** ~$3.75/day for 25 influencers (~$112.50/month)
+- **Workflow chain:** Profile URL → Posts → Post URLs → Comments → Profile URLs → Clay
+
 ### Pending Todos
 
 None yet.
@@ -60,7 +68,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-01-29 16:46 UTC
-Stopped at: Completed 01-01-PLAN.md - LinkedIn scraper validation complete
+Last session: 2026-01-29 (phase 1 execution)
+Stopped at: Phase 1 complete, ready for Phase 2 planning
 Resume file: None
-Next: Phase 2 - n8n Workflow Implementation

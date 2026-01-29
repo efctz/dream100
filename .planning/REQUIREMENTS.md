@@ -70,7 +70,7 @@ Which phases cover which requirements. Updated during roadmap creation.
 | SCRP-04 | Phase 3 | Pending |
 | SCRP-05 | Phase 3 | Pending |
 | SCRP-06 | Phase 3 | Pending |
-| SCRP-07 | Phase 1 | Pending |
+| SCRP-07 | Phase 1 | Complete |
 | AUTO-01 | Phase 2 | Pending |
 | AUTO-02 | Phase 2 | Pending |
 | AUTO-03 | Phase 2 | Pending |
